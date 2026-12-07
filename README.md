@@ -19,7 +19,3 @@ https://raw.githubusercontent.com/Giggle99/shadowrocket-modules/main/youtube-enh
   2. 嫁接 Maasea 的请求侧脚本两条：`initplayback` 起播干预 + `log_event` 请求处理（字幕翻译关闭）
 - 如果哪天上游大改版、补丁锚点对不上，`patch.py` 会直接报错让 Actions 失败，**不会**把坏模块发出去——届时调整 `patch.py` 即可。
 
-### 注意
-
-- 改进版和原版不要同时启用，会对同一批响应重复处理。
-- Apple TV 上用不了（tvOS 没有 Shadowrocket），这是 iPhone 侧的方案。
